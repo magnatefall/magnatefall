@@ -10,3 +10,12 @@ Website: https://www.magnatefall.com/
 Contact: info@magnatefall.com
 
 Google Search MAGNATEFALL
+
+## Screenshots
+
+![MagnateFall screenshot 1](en-1.png)
+
+![MagnateFall screenshot 2](en-2.png)
+
+![MagnateFall screenshot 3](en-3.png)
+
